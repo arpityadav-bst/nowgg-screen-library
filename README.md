@@ -8,7 +8,7 @@ streaming, auth, ads, or payments**, the catalog is mock data and the player is 
 visual state machine. The goal is pixel-fidelity to the live site + the Float design
 system, and clarity for whoever wires up the real product.
 
-Sibling project to `../WSUP/` (same philosophy). Maintained with the VDA design agent , 
+Sibling project to `../WSUP/` (same philosophy). Maintained with the VDA design agent,
 see `visual-designer/`.
 
 ---
